@@ -16,9 +16,8 @@
       <option value="CHF">CHF</option>
       <option value="SEK">SEK</option>
     </select>
-    <br /><br />
-    <input id="input" type="number" value="1" />
-    <br /><br />
+
+    <h2>TO</h2>
     <select id="to">
       <option value="EUR">EUR</option>
       <option value="GDP">GDP</option>
@@ -27,7 +26,12 @@
       <option value="SEK">SEK</option>
     </select>
     <br />
-    <h2>TO</h2>
+    <br /><br />
+    <h2>Ieraksti naudas daudzumu</h2>
+    <input id="input" type="number" value="1" />
+    <br /><br />
+    <button id="btn-calc"></button>
+
     <script>
       const baseRates = {
         EUR: { EUR: 1.0, GBP: 0.86, USD: 1.09, CHF: 1.06, SEK: 11.45 },
