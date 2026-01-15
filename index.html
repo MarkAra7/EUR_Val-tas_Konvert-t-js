@@ -51,14 +51,21 @@
       buttonCalc.addEventListener("click", handleClick);
 
       function handleClick() {
+        outputField.innerHTML = "";
+        inputField.value = 1;
         fromValue = fromSelect.value;
+        console.log("From " + fromValue);
         toValue = toSelect.value;
+        console.log("To " + toValue);
+        console.log(baseRates[fromValue][toValue]);
         outputField.innerText =
           inputField.value +
           " " +
           fromValue +
           " = " +
-          (baseRates[fromValue][toValue] * inputField.value).toFixed(2) +
+          (baseRates[fromValue][toValue] * parseInt(inputField.value)).toFixed(
+            2
+          ) +
           " " +
           toValue;
       }
